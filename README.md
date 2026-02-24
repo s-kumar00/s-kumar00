@@ -21,9 +21,9 @@
 <!--About Me-->
 ## About Me ✍
 <div>
- <p>
+ <!-- <p>
   <img width="240" height="280" align='right' src="./assets/walpaper.jpg"> 
-</p>
+</p> -->
   
 -   👋 Hi, this is [@Sikandar-kumar](https://github.com/s-kumar00) a curious person 👀, Who wants to learn new things every day and passionate about exploring the latest technologies from a learning perspective, and always looking forward to migrating them as well passionate about understanding the core concepts behind different popular Technological Fields as well.
 
