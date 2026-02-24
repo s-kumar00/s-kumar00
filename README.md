@@ -25,8 +25,11 @@
   <img width="240" height="280" align='right' src="./assets/walpaper.jpg"> 
 </p> -->
   
--   👋 Hi, this is [@Sikandar-kumar](https://github.com/s-kumar00) a curious person 👀, Who wants to learn new things every day and passionate about exploring the latest technologies from a learning perspective, and always looking forward to migrating them as well passionate about understanding the core concepts behind different popular Technological Fields as well.
+-   👋 Hi, this is [@Sikandar-kumar](https://github.com/s-kumar00) A Software Engineer, working at City Union Bank Ltd in Chennai and a graduate of the National Institute of Technology, where I completed my Master of Computer Applications (MCA). From the beginning of my academic life, I have been fascinated by how technology can solve real-world problems and create meaningful impact. A curious person who believes that learning never stops. Every day, I strive to improve my knowledge.
 
+Beyond technical skills, I value discipline, leadership, consistency, and continuous improvement. I want to be part of environments and aspire to work on impactful projects that combine innovation, security, and scalability where learning is encouraged, collaboration is valued, and technology is used to solve meaningful problems.
+
+With this mindset, my goal is to contribute to impactful, secure, and scalable systems while continuously improving both technically and professionally.
 </div>
 
  
