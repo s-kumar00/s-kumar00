@@ -1,52 +1,107 @@
-# Hi, I'm Sikandar Kumar 👋
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Sikandar Kumar, Software Engineer, full-stack and infrastructure, Chennai. 1,300+ LeetCode problems, contest rating 1671, MCA from NIT Warangal.">
+</picture>
 
-**Software engineer in infrastructure and full-stack development · Chennai, India**
+<p align="center">
+  <a href="https://www.linkedin.com/in/sikandar-kumar-b1a961223/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://s-kumar00.github.io/sikandar-portfolio/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://leetcode.com/sikandarsahilkumar/"><img src="https://img.shields.io/badge/LeetCode-B36B00?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <a href="mailto:sikandarsahilkumar@gmail.com"><img src="https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/sikandar-kumar-b1a961223/) [![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square)](https://s-kumar00.github.io/sikandar-portfolio/) [![LeetCode](https://img.shields.io/badge/LeetCode-B36B00?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/sikandarsahilkumar/) [![Email](https://img.shields.io/badge/Email-C5221F?style=flat-square&logo=gmail&logoColor=white)](mailto:sikandarsahilkumar@gmail.com)
+## 👨‍💻 About me
 
-- **Work:** infrastructure at City Union Bank (Linux servers, virtualization, server hardening, APIs)
-- **Build:** web apps with the MERN stack
-- **Education:** MCA, NIT Warangal (2024)
+I build web applications and look after the servers they run on.
 
-## Featured projects
+- 🏦 **Now:** infrastructure and APIs at **City Union Bank**, Chennai (since Nov 2024)
+- 🧱 **I build:** MERN apps with sign-in, payments and dashboards
+- 🧠 **I enjoy:** data structures and algorithms, 1,300+ LeetCode problems and counting
+- 🎓 **Studied:** Master of Computer Applications, NIT Warangal (2024)
+- 🤝 **Open to talking about:** software engineering, backend and DevOps roles
 
-### [Foodiago](https://github.com/s-kumar00/Foodiago) · [live demo](https://foody-t6f1.onrender.com/)
-Food ordering app with a product menu, category filter, Redux cart and Stripe Checkout.
+## 💼 Experience
+
+**City Union Bank Ltd.** · Professional Services, Infrastructure Automation · *Nov 2024 to present*
+
+- Design and build REST APIs for application integration
+- Deploy and maintain Linux servers on Nutanix and VMware
+- Harden servers to audit guidelines and tune SQL queries
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🍔 [Foodiago](https://github.com/s-kumar00/Foodiago)
+Food ordering app with category filtering, a Redux cart and Stripe Checkout.
+
 `React` `Redux` `Express` `MongoDB` `Stripe`
 
-### [Jenkins with Docker](https://github.com/s-kumar00/Jenkins)
-Docker Compose setup for running Jenkins locally with Docker-in-Docker, based on the official Jenkins instructions. Not meant for production.
-`Docker Compose` `Jenkins`
+**[Live demo](https://foody-t6f1.onrender.com/)** · [Code](https://github.com/s-kumar00/Foodiago)
 
-### [BookJoy](https://github.com/s-kumar00/BookJoy)
-Book catalogue with category browsing and admin pages to add, edit and remove books.
-`React` `Express` `MongoDB`
+</td>
+<td width="50%" valign="top">
 
-### [Authentication](https://github.com/s-kumar00/Authentication) · learning project
-Exploring sign-up and sign-in: hashed passwords, JWT, Google sign-in and an email OTP reset flow. Not production-ready.
+### 🔐 [Authentication](https://github.com/s-kumar00/Authentication)
+Learning project: hashed passwords, JWT, Google sign-in and an email OTP reset flow.
+
 `React` `Express` `MongoDB` `Firebase`
 
-## Tech stack
-**Languages**<br>
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-555555?style=flat-square)
+[Code](https://github.com/s-kumar00/Authentication)
 
-**Web**<br>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3C7A37?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-3F7E3B?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Infra and tools**<br>
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-A8322D?style=flat-square&logo=jenkins&logoColor=white) ![AWS (EC2, S3)](https://img.shields.io/badge/AWS%20%28EC2%2C%20S3%29-232F3E?style=flat-square) ![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white) ![Nutanix](https://img.shields.io/badge/Nutanix-024DA1?style=flat-square&logo=nutanix&logoColor=white) ![Git](https://img.shields.io/badge/Git-C03A20?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1F6FEB?style=flat-square&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-C2410C?style=flat-square&logo=postman&logoColor=white)
+### 📚 [BookJoy](https://github.com/s-kumar00/BookJoy)
+Online book catalogue with category browsing and a dashboard to manage books.
 
-## Problem solving
+`React` `Tailwind` `Express` `MongoDB`
+
+[Code](https://github.com/s-kumar00/BookJoy)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [Jenkins with Docker](https://github.com/s-kumar00/Jenkins)
+Run Jenkins locally with Docker Compose and Docker-in-Docker over TLS.
+
+`Jenkins` `Docker Compose`
+
+[Code](https://github.com/s-kumar00/Jenkins)
+
+</td>
+</tr>
+</table>
+
+**More:** [CodeVault](https://github.com/s-kumar00/CodeVault) (DSA solutions) · [Weather app](https://github.com/s-kumar00/weather_api) · [Portfolio site](https://github.com/s-kumar00/sikandar-portfolio)
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,react,redux,tailwind,nodejs,express&perline=9" alt="C++, Java, Python, JavaScript, React, Redux, Tailwind CSS, Node.js, Express">
+  <br>
+  <img src="https://skillicons.dev/icons?i=fastapi,mongodb,mysql,linux,docker,jenkins,aws,git,githubactions&perline=9" alt="FastAPI, MongoDB, MySQL, Linux, Docker, Jenkins, AWS, Git, GitHub Actions">
+</p>
+
+<p align="center"><b>Also:</b> SQL · REST APIs · Postman · AWS EC2 and S3 · Nutanix · VMware · server hardening</p>
+
+## 🏆 Problem solving
+
+<p align="center">
+  <a href="https://leetcode.com/sikandarsahilkumar/"><img src="https://leetcard.jacoblin.cool/sikandarsahilkumar?theme=dark&font=Inter&ext=contest" width="420" alt="LeetCode stats: 1,300+ problems solved, contest rating 1671"></a>
+</p>
+
 | Platform | Record |
 |---|---|
-| [LeetCode](https://leetcode.com/sikandarsahilkumar/) | 1,300+ problems solved, rating 1650+ |
-| GeeksforGeeks | 650+ problems solved |
-| HackerRank | 6★ Problem Solving and Python, 5★ C++ |
+| **LeetCode** | 1,300+ problems solved, contest rating 1671 (peak 1697) |
+| **GeeksforGeeks** | 650+ problems solved |
+| **HackerRank** | 6★ Problem Solving and Python, 5★ C++ |
+| **Contests** | 3rd, QFiesta '22 (NIT Warangal) · 4th, Coding Cauldron '23 (NIT Trichy) |
 
-Synced solutions are starting to collect in [CodeVault](https://github.com/s-kumar00/CodeVault).
+---
 
-## Languages on GitHub
-![Most used languages in s-kumar00's public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=s-kumar00&layout=compact&hide_border=true)
-
-## Let's connect
-I'm glad to talk about backend, infrastructure and DevOps work.
+<p align="center"><b>Thanks for visiting!</b> Let's connect on <a href="https://www.linkedin.com/in/sikandar-kumar-b1a961223/">LinkedIn</a>. ⭐</p>
