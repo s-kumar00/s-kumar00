@@ -39,7 +39,7 @@ Exploring sign-up and sign-in: hashed passwords, JWT, Google sign-in and an emai
 ## Problem solving
 | Platform | Record |
 |---|---|
-| [LeetCode](https://leetcode.com/sikandarsahilkumar/) | 1,100+ problems solved, rating 1650+ |
+| [LeetCode](https://leetcode.com/sikandarsahilkumar/) | 1,300+ problems solved, rating 1650+ |
 | GeeksforGeeks | 650+ problems solved |
 | HackerRank | 6★ Problem Solving and Python, 5★ C++ |
 
