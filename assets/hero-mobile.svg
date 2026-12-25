@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="440" viewBox="0 0 420 440" role="img" aria-label="Sikandar Kumar, software engineer, full-stack and infrastructure. City Union Bank, Chennai. MCA, NIT Warangal. 1,300+ LeetCode problems, contest rating 1671.">
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+.i{animation:in .6s ease both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.i{animation:none}}
+</style>
+<rect x="1" y="1" width="418" height="438" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="24" y="24" width="56" height="4" rx="2" fill="#58a6ff"/>
+<text class="s i" style="animation-delay:0s" x="24" y="58" font-size="16" fill="#8b949e">Hi, I'm</text>
+<text class="s i" style="animation-delay:0.1s" x="24" y="100" font-size="40" font-weight="700" fill="#f0f6fc">Sikandar Kumar</text>
+<text class="s i" style="animation-delay:0.2s" x="24" y="130" font-size="20" font-weight="600" fill="#58a6ff">Software Engineer</text>
+<text class="s i" style="animation-delay:0.3s" x="24" y="154" font-size="15" fill="#c9d1d9">Full-Stack &amp; Infrastructure · Chennai, India</text>
+<g class="i" style="animation-delay:0.4s"><rect x="24" y="184" width="118" height="70" rx="10" fill="#161b22" stroke="#30363d"/><text class="s" x="83" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#f0f6fc">1,300+</text><text class="s" x="83" y="239" text-anchor="middle" font-size="12" fill="#8b949e">LeetCode solved</text></g>
+<g class="i" style="animation-delay:0.5s"><rect x="151" y="184" width="118" height="70" rx="10" fill="#161b22" stroke="#30363d"/><text class="s" x="210" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#f0f6fc">1671</text><text class="s" x="210" y="239" text-anchor="middle" font-size="12" fill="#8b949e">contest rating</text></g>
+<g class="i" style="animation-delay:0.6s"><rect x="278" y="184" width="118" height="70" rx="10" fill="#161b22" stroke="#30363d"/><text class="s" x="337" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#f0f6fc">NIT</text><text class="s" x="337" y="239" text-anchor="middle" font-size="12" fill="#8b949e">Warangal, MCA</text></g>
+<rect x="24" y="272" width="372" height="148" rx="10" fill="#161b22" stroke="#30363d"/>
+<circle cx="42" cy="290" r="5" fill="#ff5f56"/>
+<circle cx="58" cy="290" r="5" fill="#ffbd2e"/>
+<circle cx="74" cy="290" r="5" fill="#27c93f"/>
+<text class="m i" style="animation-delay:0.6s" x="42" y="320" fill="#c9d1d9"><tspan fill="#3fb950">$</tspan><tspan x="58" fill="#58a6ff">work</tspan><tspan x="116">City Union Bank</tspan></text>
+<text class="m i" style="animation-delay:0.95s" x="42" y="344" fill="#c9d1d9"><tspan fill="#3fb950">$</tspan><tspan x="58" fill="#58a6ff">build</tspan><tspan x="116">React · Node · MongoDB</tspan></text>
+<text class="m i" style="animation-delay:1.3s" x="42" y="368" fill="#c9d1d9"><tspan fill="#3fb950">$</tspan><tspan x="58" fill="#58a6ff">ops</tspan><tspan x="116">Linux · Docker · Jenkins</tspan></text>
+<text class="m i" style="animation-delay:1.65s" x="42" y="392" fill="#c9d1d9"><tspan fill="#3fb950">$</tspan><tspan x="58" fill="#58a6ff">solve</tspan><tspan x="116">C++ · Java · Python</tspan></text>
+</svg>
