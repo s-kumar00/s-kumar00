@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Sikandar Kumar, Software Engineer, full-stack and infrastructure, Chennai. 1,300+ LeetCode problems, contest rating 1671, MCA from NIT Warangal.">
+  <img src="assets/hero.svg" width="100%" alt="Sikandar Kumar, Full-Stack Software Engineer, Chennai. 1,300+ LeetCode problems, contest rating 1671, MCA from NIT Warangal.">
 </picture>
 
 <p align="center">
@@ -12,21 +12,22 @@
 
 ## 👨‍💻 About me
 
-I build web applications and look after the servers they run on.
+I build web applications, from React front ends to the APIs and databases behind them.
 
-- 🏦 **Now:** infrastructure and APIs at **City Union Bank**, Chennai (since Nov 2024)
-- 🧱 **I build:** MERN apps with sign-in, payments and dashboards
+- 🏦 **Now:** Software Engineer at **City Union Bank**, Chennai (since Nov 2024)
+- 🧱 **I build:** React and Node.js apps with sign-in, payments and dashboards
 - 🧠 **I enjoy:** data structures and algorithms, 1,300+ LeetCode problems and counting
 - 🎓 **Studied:** Master of Computer Applications, NIT Warangal (2024)
-- 🤝 **Open to talking about:** software engineering, backend and DevOps roles
+- 🤝 **Open to talking about:** software engineering and full-stack roles
 
 ## 💼 Experience
 
-**City Union Bank Ltd.** · Professional Services, Infrastructure Automation · *Nov 2024 to present*
+**City Union Bank Ltd.** · Software Engineer · *Nov 2024 to present*
 
-- Design and build REST APIs for application integration
-- Deploy and maintain Linux servers on Nutanix and VMware
-- Harden servers to audit guidelines and tune SQL queries
+- Build reusable React.js components and feature modules for enterprise banking applications, with Redux for state management
+- Integrate RESTful services and implement JWT authentication with role-based access control
+- Tune front-end performance and database operations across MySQL, MongoDB, AWS DynamoDB and RDS
+- Support CI/CD with GitHub, Jenkins and Docker, and troubleshoot Linux production environments
 
 ## 🚀 Featured projects
 
@@ -87,7 +88,7 @@ Run Jenkins locally with Docker Compose and Docker-in-Docker over TLS.
   <img src="https://skillicons.dev/icons?i=fastapi,mongodb,mysql,linux,docker,jenkins,aws,git,githubactions&perline=9" alt="FastAPI, MongoDB, MySQL, Linux, Docker, Jenkins, AWS, Git, GitHub Actions">
 </p>
 
-<p align="center"><b>Also:</b> SQL · REST APIs · Postman · AWS EC2 and S3 · Nutanix · VMware · server hardening</p>
+<p align="center"><b>Also:</b> SQL · REST APIs · Postman · AWS (EC2, S3, DynamoDB, RDS) · Spring Boot · Nutanix · VMware</p>
 
 ## 🏆 Problem solving
 
